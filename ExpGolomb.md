@@ -6,8 +6,8 @@ see: [publish to global](https://github.com/uupaa/WebModule/wiki/WebModule.js#pu
 
 ## ExpGolomb
 
-- ExpGolomb.encode(value:UINT32):BinaryString
-- ExpGolomb.decode(value:BinaryString):UINT32
+- [ExpGolomb.encode](#expgolombencode)(value:UINT32):BinaryString
+- [ExpGolomb.decode](#expgolombdecode)(value:BinaryString):UINT32
 
 ## ExpGolomb.encode
 
